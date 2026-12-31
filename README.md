@@ -34,13 +34,17 @@ A: Kerbal Powerplants is a new mod, while we have done internal testing the only
 * 🟨 J-68 "Pendragon" Afterburning Turbojet
 * ⬛ J-20 "Bloom" Radial Pulsejet
 * ⬛ J-43 "Ingrate" Miniaturised Turbojet
-* ⬛ J-605 "Whisper" Low-Observable Turbofan
+* ⬛ J-S903 "Whisper" Low-Observable Turbofan
+* 🟨 J-33 "Margay" Afterburning Turbofan
+* 🟧 J-A177 "Serval" Afterburning Turbofan
+* 🟧 J-400 "Ocelot" Afterburning Turbofan
+  
 * ✅ J-9 "Grumble" Turbofan
 * ✅ J-S485 "Puma" Afterburning Turbofan
 * ✅ J-V491 "Lion" Vectored Afterburning Turbofan
 * ✅ Inline Lift Fan
 * ✅ J-U16 “Zephyr” Unducted Turbofan
-* ✅ J-410 "Jaguar" Afterburning Turbofan
+* ✅ J-429 "Jaguar" Afterburning Turbofan
 * ✅ J-28 "Tiger" Afterburning Turbojet
 * ✅ J-X5 "Jolt" Turbo Ramjet
 * ✅ J-250 "Leopard" Afterburning Turbofan
